@@ -14,24 +14,14 @@ class Solution:
     
         while len(stack) > 0:
             curr = stack.pop()
+            curr.left, curr.right = curr.right, curr.left
 
-            if curr.left and curr.right:
-                tmp_left = curr.left
-                curr.left = curr.right
-                curr.right = tmp_left
-                stack.append(curr.right)
+            if curr.left:
                 stack.append(curr.left)
-            elif not curr.left and curr.right:
-                curr.left = curr.right
-                stack.append(curr.left)
-                curr.right = None
-            elif not curr.right and curr.left:
-                curr.right = curr.left
+            if curr.right:
                 stack.append(curr.right)
-                curr.left = None
 
         return root
-            
             
             
 
