@@ -10,28 +10,20 @@ class Solution:
         if not root:
             return []
         
+        queue = deque([(root, 0)])
         res = []
-        queue = [(root, 1)]
-        res.append([root.val])
 
-        while len(queue) > 0:
-            curr, depth = queue[0]
-            queue = queue[1:]
+        while queue:
+            curr, depth = queue.popleft()
 
-            level = []
+            if depth == len(res):
+                res.append([])
+            res[depth].append(curr.val)
 
             if curr.left:
-                level.append(curr.left.val)
                 queue.append((curr.left, depth + 1))
             if curr.right:
-                level.append(curr.right.val)
-                queue.append((curr.right, depth + 1)) 
-
-            if level:
-                if len(res) == (depth+1):
-                    res[depth].extend(level)
-                else:    
-                    res.append(level)
+                queue.append((curr.right, depth + 1))
 
         return res
         
