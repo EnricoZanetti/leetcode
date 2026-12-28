@@ -63,6 +63,7 @@
 | [0012-integer-to-roman](https://github.com/EnricoZanetti/leetcode/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/EnricoZanetti/leetcode/tree/master/0013-roman-to-integer) |
 | [0066-plus-one](https://github.com/EnricoZanetti/leetcode/tree/master/0066-plus-one) |
+| [0070-climbing-stairs](https://github.com/EnricoZanetti/leetcode/tree/main/0070-climbing-stairs/) | Easy |
 ## Recursion
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -105,6 +106,7 @@
 | [0045-jump-game-ii](https://github.com/EnricoZanetti/leetcode/tree/master/0045-jump-game-ii) |
 | [0053-maximum-subarray](https://github.com/EnricoZanetti/leetcode/tree/master/0053-maximum-subarray) |
 | [0055-jump-game](https://github.com/EnricoZanetti/leetcode/tree/master/0055-jump-game) |
+| [0070-climbing-stairs](https://github.com/EnricoZanetti/leetcode/tree/main/0070-climbing-stairs/) | Easy |
 ## Bit Manipulation
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -182,4 +184,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0020-valid-parentheses](https://github.com/EnricoZanetti/leetcode/tree/main/0020-valid-parentheses/) | Easy |
+## Memoization
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0070-climbing-stairs](https://github.com/EnricoZanetti/leetcode/tree/main/0070-climbing-stairs/) | Easy |
 <!---LeetCode Topics End-->
