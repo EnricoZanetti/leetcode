@@ -39,6 +39,7 @@
 | [0053-maximum-subarray](https://github.com/EnricoZanetti/leetcode/tree/master/0053-maximum-subarray) |
 | [0055-jump-game](https://github.com/EnricoZanetti/leetcode/tree/master/0055-jump-game) |
 | [0066-plus-one](https://github.com/EnricoZanetti/leetcode/tree/master/0066-plus-one) |
+| [0198-house-robber](https://github.com/EnricoZanetti/leetcode/tree/main/0198-house-robber/) | Medium |
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -107,6 +108,7 @@
 | [0053-maximum-subarray](https://github.com/EnricoZanetti/leetcode/tree/master/0053-maximum-subarray) |
 | [0055-jump-game](https://github.com/EnricoZanetti/leetcode/tree/master/0055-jump-game) |
 | [0070-climbing-stairs](https://github.com/EnricoZanetti/leetcode/tree/main/0070-climbing-stairs/) | Easy |
+| [0198-house-robber](https://github.com/EnricoZanetti/leetcode/tree/main/0198-house-robber/) | Medium |
 ## Bit Manipulation
 | Problem Name | Difficulty |
 | ------- | ------- |
