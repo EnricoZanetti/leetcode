@@ -63,6 +63,7 @@
 | [0009-palindrome-number](https://github.com/EnricoZanetti/leetcode/tree/master/0009-palindrome-number) |
 | [0012-integer-to-roman](https://github.com/EnricoZanetti/leetcode/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/EnricoZanetti/leetcode/tree/master/0013-roman-to-integer) |
+| [0062-unique-paths](https://github.com/EnricoZanetti/leetcode/tree/main/0062-unique-paths/) | Medium |
 | [0066-plus-one](https://github.com/EnricoZanetti/leetcode/tree/master/0066-plus-one) |
 | [0070-climbing-stairs](https://github.com/EnricoZanetti/leetcode/tree/main/0070-climbing-stairs/) | Easy |
 ## Recursion
@@ -107,6 +108,7 @@
 | [0045-jump-game-ii](https://github.com/EnricoZanetti/leetcode/tree/master/0045-jump-game-ii) |
 | [0053-maximum-subarray](https://github.com/EnricoZanetti/leetcode/tree/master/0053-maximum-subarray) |
 | [0055-jump-game](https://github.com/EnricoZanetti/leetcode/tree/master/0055-jump-game) |
+| [0062-unique-paths](https://github.com/EnricoZanetti/leetcode/tree/main/0062-unique-paths/) | Medium |
 | [0070-climbing-stairs](https://github.com/EnricoZanetti/leetcode/tree/main/0070-climbing-stairs/) | Easy |
 | [0198-house-robber](https://github.com/EnricoZanetti/leetcode/tree/main/0198-house-robber/) | Medium |
 ## Bit Manipulation
@@ -190,4 +192,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0070-climbing-stairs](https://github.com/EnricoZanetti/leetcode/tree/main/0070-climbing-stairs/) | Easy |
+## Combinatorics
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0062-unique-paths](https://github.com/EnricoZanetti/leetcode/tree/main/0062-unique-paths/) | Medium |
 <!---LeetCode Topics End-->
