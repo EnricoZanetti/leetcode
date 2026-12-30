@@ -18,6 +18,7 @@
 | [0049-group-anagrams](https://github.com/EnricoZanetti/leetcode/tree/master/0049-group-anagrams) |
 | [0058-length-of-last-word](https://github.com/EnricoZanetti/leetcode/tree/master/0058-length-of-last-word) |
 | [0187-repeated-dna-sequences](https://github.com/EnricoZanetti/leetcode/tree/master/0187-repeated-dna-sequences) |
+| [1143-longest-common-subsequence](https://github.com/EnricoZanetti/leetcode/tree/main/1143-longest-common-subsequence/) | Medium |
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -111,6 +112,7 @@
 | [0062-unique-paths](https://github.com/EnricoZanetti/leetcode/tree/main/0062-unique-paths/) | Medium |
 | [0070-climbing-stairs](https://github.com/EnricoZanetti/leetcode/tree/main/0070-climbing-stairs/) | Easy |
 | [0198-house-robber](https://github.com/EnricoZanetti/leetcode/tree/main/0198-house-robber/) | Medium |
+| [1143-longest-common-subsequence](https://github.com/EnricoZanetti/leetcode/tree/main/1143-longest-common-subsequence/) | Medium |
 ## Bit Manipulation
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -196,4 +198,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0062-unique-paths](https://github.com/EnricoZanetti/leetcode/tree/main/0062-unique-paths/) | Medium |
+## Longest Common Subsequence
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1143-longest-common-subsequence](https://github.com/EnricoZanetti/leetcode/tree/main/1143-longest-common-subsequence/) | Medium |
 <!---LeetCode Topics End-->
